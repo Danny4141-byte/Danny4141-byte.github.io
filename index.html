@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Feliz Navidad ❤️</title>
+
+  <!-- Fuente navideña -->
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PANTALLA 1 -->
+  <section class="screen active" id="screen1">
+    <h1 class="christmas-title">Feliz Navidad <span class="lights">✨</span></h1>
+    <p class="subtitle-love">🎁 REGALO PARA MI AMOR ERISITA 🎁</p>
+    <button class="open-gift-btn" onclick="nextScreen(2)">🎄 OPEN YOUR GIFT 🎄</button>
+  </section>
+
+  <!-- PANTALLA 2 - CARTA -->
+  <section class="screen" id="screen2">
+    <div class="letter-envelope">
+      <div class="letter-paper">
+        <h2>🎄 Para ti, de Daniel 🎄</h2>
+        <p>
+          Natal pertama kami<br><br>
+          This Christmas is very special to me because it’s the first one I get to celebrate with you in my life. Even though distance exists, my heart feels closer to you than ever.
+
+Despite the discussions, the frustrations, and our “evolutions,” we’re still here, together—and that says a lot. I want you to know how grateful I am for your love, your presence, and everything you are.
+
+Thank you for being here, for loving me, and for choosing me every day. I love you, and I hope we get to spend many more Christmases together.
+
+Aku cinta kamu, my Erisita ❤️
+        </p>
+      </div>
+    </div>
+
+    <button class="continue-btn" onclick="nextScreen(3)">✨ Continuar ✨</button>
+  </section>
+
+  <!-- PANTALLA 3 - VIDEO / ILUSTRACIÓN -->
+  <section class="screen" id="screen3">
+    <h2 class="fade-title">✨ us next Christmas 🫣✨</h2>
+
+    <div class="video-box">
+      <video id="video" poster="poster.jpg" preload="metadata">
+        <source src="video.mp4" type="video/mp4" />
+        Tu navegador no soporta video.
+      </video>
+
+      <button class="play-btn" id="playBtn" onclick="playVideo()">▶ Animation</button>
+    </div>
+
+    <button class="continue-btn" onclick="nextScreen(4)">Last surprise</button>
+  </section>
+
+  <!-- PANTALLA 4 - RULETA -->
+  <section class="screen" id="screen4">
+    <h2 class="roulette-title">🎄 Christmas Roulette 🎄</h2>
+
+    <div class="roulette-wrapper">
+      <div class="pointer" aria-hidden="true"></div>
+
+      <div class="wheel-container">
+        <div id="wheel" aria-hidden="true">
+          <span class="label label-0"> $0</span>
+          <span class="label label-50"> $5</span>
+          <span class="label label-150"> $15</span>
+          <span class="label label-200"> $20</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <!-- UN SOLO BOTÓN: cambia texto y comportamiento -->
+      <button id="actionBtn" class="spin-btn">🎁 Spin 🎁</button>
+    </div>
+
+    <div id="result" class="result" aria-live="polite"></div>
+  </section>
+
+  <div id="confetti" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
